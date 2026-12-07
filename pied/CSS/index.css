@@ -44,7 +44,7 @@ body{
     transition: transform 0.5s ease;
 }
 
-.logo:hover{
+.logo:hover, .logo:focus-within{
     transform: rotate(360deg);
 }
 
