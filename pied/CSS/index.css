@@ -25,7 +25,7 @@ body{
 }
 
 /*css menu déroulant*/
-.header{
+#header{
     display: flex;
     align-items: center;
     position: fixed;
@@ -39,16 +39,20 @@ body{
     border-bottom:5px solid var(--peau-foncé);
 }
 
-.logo{
+#logo{
     margin-left: 5%;
     transition: transform 0.5s ease;
 }
 
-.logo:hover, .logo:focus-within{
+#logo:hover, #logo:focus-within{
     transform: rotate(360deg);
 }
 
-.menu {
+#menu-tel{
+    width: 100%;
+}
+
+#menu {
     display: flex;
     justify-content:space-evenly;
     width: 100%;
@@ -60,7 +64,7 @@ body{
     border-radius: 1rem;
 }
 
-.menu li:hover .menu-item, .menu li:focus-within .menu-item{
+#menu li:hover .menu-item, #menu li:focus-within .menu-item{
     background-color: var(--blanc);
     color: var(--graphite);
 }
@@ -74,11 +78,11 @@ body{
     top: -2px;
 }
 
-.menu li:hover .menu-item-logo, .menu li:focus-within .menu-item-logo{
+#menu li:hover .menu-item-logo, #menu li:focus-within .menu-item-logo{
     transform: rotate(180deg);
 }
 
-.menu li:hover .sous-menu, .menu li:focus-within .sous-menu{
+#menu li:hover .sous-menu, #menu li:focus-within .sous-menu{
     display: flex;      
     flex-direction: column;
 }
@@ -129,14 +133,18 @@ body{
     background-color:var(--peau-tres-claire) ;
     border-color: var(--peau);
 }
+
+#logo-tel{
+    display: none;
+}
 /*fin css menu déroulant*/
 
-/*debut corps de la page*/
+/*debut css main*/
 main {
     flex: 1;
 }
 
-.titre{ 
+#titre{ 
     display: flex;
     flex-direction: column;
     margin-top: 80px;
@@ -146,7 +154,6 @@ main {
     font-size: 40px;
     font-weight: bold;  
     border-radius: 0  0 3rem 3rem;
-    font-weight: bold;
 }
 
 .text_important{ 
@@ -163,16 +170,15 @@ main {
 }
 
 .text{
-    margin: 10%;
-    margin-top: 4%;
-    margin-bottom: 4%;
+    margin: 4% 10% 4% 10%;
     width:80%;
     font-size: 25px;
 }
+
 .text h2{
     color: var(--peau);
 }
-/*fin corps de la page*/
+/*fin css main*/
 
 /*css footer*/
 footer {
@@ -187,3 +193,80 @@ footer {
     border-top:5px solid var(--peau-foncé);
 }
 /*fin css footer*/
+
+@media (max-width: 768px){
+    #header{
+        font-size: x-small;
+        padding: 8px 20px 8px 20px;
+    }
+    #logo{
+        margin: 0 5px 0 -15px;
+    }
+
+    #menu-tel{
+        display: flex;
+        flex-direction: column;
+        margin-right: -3% ;
+        border-left: transparent solid 2px;
+    }
+
+    #menu-tel:hover{
+        border-left: var(--peau-foncé) solid 2px;
+    }
+
+    #logo-tel{
+        display: flex;
+        justify-content: end;
+        margin-right: 4% ;
+    } 
+
+    #menu-tel:hover #menu, #menu-tel:focus-within #menu {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #menu{
+        display: none;  
+        text-align: right;
+    }
+
+    .menu-item-logo{
+        display: none;
+    }
+
+    #menu li{
+        padding: 15px 0 15px 0;
+    }
+
+    .sous-menu{
+        top: -5%;
+        left: 100px;
+        background-color: transparent;
+        box-shadow: none;
+        height: 100%;
+        width : 55%
+    }
+
+    .sous-menu-item{
+        color: var(--peau);
+    }
+
+    .sous-menu li:hover .sous-menu-item{
+        color: var(--peau-claire);
+    }
+
+    .sous-menu li:hover{
+        background-color: transparent;
+        border-color:transparent ;
+    }
+
+    #menu li:hover .menu-item{
+        background-color: transparent;
+        border-color:transparent ;
+        color: var(--peau-claire);
+    }
+
+    .sous-menu-item-logo{
+        display: none
+    }
+} 
