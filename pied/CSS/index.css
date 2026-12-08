@@ -199,6 +199,7 @@ footer {
     #header{
         font-size: small;
         padding: 8px 20px 8px 20px;
+        border-bottom:4px solid var(--peau-foncé);
     }
 
     #logo{
@@ -297,6 +298,7 @@ footer {
     footer {
         padding: 10px;
         font-size: x-small;
+        border-top:3px solid var(--peau-foncé);
     }
     /*fin css footer tel*/
 } 
