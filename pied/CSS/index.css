@@ -193,3 +193,80 @@ footer {
     border-top:5px solid var(--peau-foncé);
 }
 /*fin css footer*/
+
+@media (max-width: 768px){
+    #header{
+        font-size: x-small;
+        padding: 8px 20px 8px 20px;
+    }
+    #logo{
+        margin: 0 5px 0 -15px;
+    }
+
+    #menu-tel{
+        display: flex;
+        flex-direction: column;
+        margin-right: -3% ;
+        border-left: transparent solid 2px;
+    }
+
+    #menu-tel:hover{
+        border-left: var(--peau-foncé) solid 2px;
+    }
+
+    #logo-tel{
+        display: flex;
+        justify-content: end;
+        margin-right: 4% ;
+    } 
+
+    #menu-tel:hover #menu, #menu-tel:focus-within #menu {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #menu{
+        display: none;  
+        text-align: right;
+    }
+
+    .menu-item-logo{
+        display: none;
+    }
+
+    #menu li{
+        padding: 15px 0 15px 0;
+    }
+
+    .sous-menu{
+        top: -5%;
+        left: 100px;
+        background-color: transparent;
+        box-shadow: none;
+        height: 100%;
+        width : 55%
+    }
+
+    .sous-menu-item{
+        color: var(--peau);
+    }
+
+    .sous-menu li:hover .sous-menu-item{
+        color: var(--peau-claire);
+    }
+
+    .sous-menu li:hover{
+        background-color: transparent;
+        border-color:transparent ;
+    }
+
+    #menu li:hover .menu-item{
+        background-color: transparent;
+        border-color:transparent ;
+        color: var(--peau-claire);
+    }
+
+    .sous-menu-item-logo{
+        display: none
+    }
+} 
