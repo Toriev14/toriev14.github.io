@@ -151,7 +151,7 @@ main {
     padding: 50px;
     background-color: var(--graphite);
     color: var(--peau);
-    font-size: 40px;
+    font-size: 30px;
     font-weight: bold;  
     border-radius: 0  0 3rem 3rem;
 }
@@ -163,7 +163,7 @@ main {
     padding: 50px;
     background-color: var(--graphite);
     color: var(--peau);
-    font-size: 40px;
+    font-size: 30px;
     font-weight: bold;  
     border-radius: 3rem;
     font-weight: bold;
@@ -195,12 +195,15 @@ footer {
 /*fin css footer*/
 
 @media (max-width: 768px){
+    /*css navbar tel*/
     #header{
         font-size: small;
         padding: 8px 20px 8px 20px;
     }
+
     #logo{
         margin: 0 5px 0 -15px;
+        transform: scale(0.8);
     }
 
     #menu-tel{
@@ -210,7 +213,7 @@ footer {
         border-left: transparent solid 2px;
     }
 
-    #menu-tel:hover{
+    #menu-tel:hover, #menu-tel:focus-within{
         border-left: var(--peau-foncé) solid 2px;
     }
 
@@ -219,6 +222,14 @@ footer {
         justify-content: end;
         margin-right: 4% ;
     } 
+
+    #logo-tel img{
+        transition: transform 0.2s ease;
+    }
+
+    #menu-tel:hover #logo-tel img, #menu-tel:focus-within #logo-tel img{
+        transform: rotate(-90deg);
+    }
 
     #menu-tel:hover #menu, #menu-tel:focus-within #menu {
         display: flex;
@@ -230,12 +241,18 @@ footer {
         text-align: right;
     }
 
-    .menu-item-logo{
-        display: none;
-    }
-
     #menu li{
         padding: 15px 0 15px 0;
+    }
+
+    #menu li:hover .menu-item, #menu li:focus-within .menu-item{
+        background-color: transparent;
+        border-color:transparent ;
+        color: var(--peau-claire);
+    }
+
+    .menu-item-logo{
+        display: none;
     }
 
     .sous-menu{
@@ -247,30 +264,39 @@ footer {
         width : 55%
     }
 
+    .sous-menu li:hover, .sous-menu li:focus-within{
+        background-color: transparent;
+        border-color:transparent ;
+    }
+   
     .sous-menu-item{
         color: var(--peau);
     }
 
-    .sous-menu li:hover .sous-menu-item{
+    .sous-menu li:hover .sous-menu-item, .sous-menu li:focus-within .sous-menu-item{
         color: var(--peau-claire);
-    }
-
-    .sous-menu li:hover{
-        background-color: transparent;
-        border-color:transparent ;
-    }
-
-    #menu li:hover .menu-item{
-        background-color: transparent;
-        border-color:transparent ;
-        color: var(--peau-claire);
-    }
-
+    } 
+    
     .sous-menu-item-logo{
         display: none
     }
+    /*fin css navbar tel*/
 
-    #titre{
-        font-size: 10px;
+    /*css corp tel*/
+    #titre, .text_important{
+        margin-top: 50px ;
+        font-size: 18px;
     }
+
+    .text{
+        font-size: 15px;
+    }
+    /*fin css corp tel*/
+
+    /*css footer tel*/
+    footer {
+        padding: 10px;
+        font-size: x-small;
+    }
+    /*fin css footer tel*/
 } 
