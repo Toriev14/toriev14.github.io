@@ -269,4 +269,8 @@ footer {
     .sous-menu-item-logo{
         display: none
     }
+
+    #titre{
+        font-size: 10px;
+    }
 } 
