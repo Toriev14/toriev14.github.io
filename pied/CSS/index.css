@@ -170,7 +170,6 @@ main {
     font-size: clamp(18px, 4vw, 30px);
     font-weight: bold;  
     border-radius: 3rem 3rem 0 0;
-    font-weight: bold;
 }
 
 .text{
