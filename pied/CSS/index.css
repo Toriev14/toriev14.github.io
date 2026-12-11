@@ -7,6 +7,7 @@
     --peau-tres-claire:#fcf4ed;
     --blanc: #ffffff;
     --shadow:#090e0e;
+    --transparent: transparent;
 }
 
 *{
@@ -110,7 +111,7 @@ body{
 .sous-menu li{
     padding: 10px;
     border-radius: 1rem;
-    border: 2px solid transparent;
+    border: 2px solid var(--transparent);
 }
 
 .sous-menu li:hover, .sous-menu li:focus-within{
@@ -253,11 +254,11 @@ main {
 }
 
 .lien-index-item div :last-child{
-    border-bottom: 2px solid transparent;
+    border-bottom: 2px solid var(--transparent);
 }
 
 .lien-index-item:hover div :last-child{
-    border-bottom: 2px solid transparent;
+    border-bottom: 2px solid var(--transparent);
 }
 
 .lien-index-item div a{
@@ -304,7 +305,7 @@ footer {
         display: flex;
         flex-direction: column;
         margin-right: -3% ;
-        border-left: transparent solid 2px;
+        border-left: var(--transparent) solid 2px;
     }
 
     #menu-tel:hover, #menu-tel:focus-within{
@@ -340,8 +341,8 @@ footer {
     }
 
     #menu li:hover .menu-item, #menu li:focus-within .menu-item{
-        background-color: transparent;
-        border-color:transparent ;
+        background-color: var(--transparent);
+        border-color:var(--transparent) ;
         color: var(--peau-claire);
     }
 
@@ -352,15 +353,15 @@ footer {
     .sous-menu{
         top: -5%;
         left: 100px;
-        background-color: transparent;
+        background-color: var(--transparent);
         box-shadow: none;
         height: 100%;
         width : 55%
     }
 
     .sous-menu li:hover, .sous-menu li:focus-within{
-        background-color: transparent;
-        border-color:transparent ;
+        background-color: var(--transparent);
+        border-color:var(--transparent) ;
     }
    
     .sous-menu-item{
