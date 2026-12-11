@@ -2,7 +2,7 @@
     /*color-scheme: light dark;*/
     --graphite:#343233;
     --peau:#d9bd9f;
-    --peau-foncé: #9d8b78;
+    --peau-fonce: #9d8b78;
     --peau-claire:#fceee1;
     --peau-tres-claire:#fcf4ed;
     --blanc: #ffffff;
@@ -24,7 +24,7 @@ body{
     flex-direction: column;
 }
 
-/*css menu déroulant*/
+/*css menu deroulant*/
 #header{
     display: flex;
     align-items: center;
@@ -36,7 +36,8 @@ body{
     padding: 20px;
     font-size: 20px;
     font-weight: bold;
-    border-bottom:5px solid var(--peau-foncé);
+    border-bottom:5px solid var(--peau-fonce);
+    z-index: 1;
 }
 
 #logo{
@@ -137,7 +138,7 @@ body{
 #logo-tel{
     display: none;
 }
-/*fin css menu déroulant*/
+/*fin css menu deroulant*/
 
 /*debut css main*/
 main {
@@ -151,7 +152,7 @@ main {
     padding: 50px;
     background-color: var(--graphite);
     color: var(--peau);
-    font-size: 30px;
+    font-size: clamp(18px, 4vw, 30px);
     font-weight: bold;  
     border-radius: 0  0 3rem 3rem;
 }
@@ -159,25 +160,117 @@ main {
 .text_important{ 
     display: flex;
     flex-direction: column;
-    margin: 0 10% 0 10%;
+    margin: 4% 20% 0% 20%;
     padding: 50px;
     background-color: var(--graphite);
     color: var(--peau);
-    font-size: 30px;
+    font-size: clamp(18px, 4vw, 30px);
     font-weight: bold;  
-    border-radius: 3rem;
+    border-radius: 3rem 3rem 0 0;
     font-weight: bold;
 }
 
 .text{
-    margin: 4% 10% 4% 10%;
-    width:80%;
-    font-size: 25px;
+    margin: 4% 20% 4% 20%;
+    width: 60%;
+    font-size: clamp(15px, 4vw, 25px);
 }
 
 .text h2{
     color: var(--peau);
 }
+
+#lien-index{
+    display: flex;  
+    justify-content: space-evenly;
+    align-items: stretch;
+    width: 60%;
+    margin: 0% 20% 4% 20%;
+    border: 5px solid var(--graphite);
+    border-radius: 0 0 3rem 3rem;
+}
+
+.lien-index-item{
+    margin:4% 0 4% 0;
+    border: 3px solid var(--graphite);
+    border-radius: 1rem;
+    font-size: clamp(10px, 4vw, 20px);
+    width: 20%;
+    text-align: center;
+    transition: transform 0.5s ease;
+}
+
+.lien-index-item:hover {
+    transform: scale(1.2);
+    border-color: var(--peau-fonce);
+    background-color: var(--peau-tres-claire);
+}
+
+.lien-index-item h2::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    background-size: cover;
+    filter: blur(2px);
+    z-index: -1;
+}
+
+#item-1::before{
+    background-image: url(../IMG/pied-anatomie.png);
+}
+
+#item-2::before{
+    background-image: url(../IMG/pied-malade.png);
+}
+
+#item-3::before{
+    background-image: url(../IMG/pied-maquiller.png);
+}
+
+#item-4::before{
+    background-image: url(../IMG/pied-admiration.png);
+}
+
+.lien-index-item h2{
+    padding: 10px;
+    border-radius:0.8rem 0.8rem 0 0;
+    position: relative;
+    overflow: hidden;
+    color: var(--graphite);
+}
+
+.lien-index-item div{
+    padding:0 10px 0 10px;
+    border-top: 3px solid var(--graphite);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 1rem 1rem;
+    overflow: hidden;   
+}
+
+.lien-index-item:hover div{
+    border-color: var(--peau-fonce);
+}
+
+.lien-index-item div :last-child{
+    border-bottom: 2px solid transparent;
+}
+
+.lien-index-item:hover div :last-child{
+    border-bottom: 2px solid transparent;
+}
+
+.lien-index-item div a{
+    padding: 10px 0 10px 0;
+    border-bottom: 2px solid var(--graphite);
+    color: var(--peau);
+}
+
+.lien-index-item:hover div a {
+    border-color: var(--peau-fonce);
+    color: var(--graphite);
+}
+/*
 /*fin css main*/
 
 /*css footer*/
@@ -190,7 +283,7 @@ footer {
     justify-content: center;
     align-items: center;
     width: 100%;
-    border-top:5px solid var(--peau-foncé);
+    border-top:5px solid var(--peau-fonce);
 }
 /*fin css footer*/
 
@@ -199,7 +292,7 @@ footer {
     #header{
         font-size: small;
         padding: 8px 20px 8px 20px;
-        border-bottom:4px solid var(--peau-foncé);
+        border-bottom:4px solid var(--peau-fonce);
     }
 
     #logo{
@@ -215,7 +308,7 @@ footer {
     }
 
     #menu-tel:hover, #menu-tel:focus-within{
-        border-left: var(--peau-foncé) solid 2px;
+        border-left: var(--peau-fonce) solid 2px;
     }
 
     #logo-tel{
@@ -286,11 +379,32 @@ footer {
     /*css corp tel*/
     #titre, .text_important{
         margin-top: 50px ;
-        font-size: 18px;
+    }
+
+    .text_important{
+        margin:10% 10% 0 10%;
+        padding: 30px;
     }
 
     .text{
-        font-size: 15px;
+        width: 80%;
+        margin:10%;
+    }
+
+    #lien-index{
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+        margin: 0 10% 10% 10%;
+        border-radius: 0 0 2rem 2rem;
+    }
+
+    .lien-index-item{
+        width: 90%;
+    }
+
+    .lien-index-item:hover {
+        transform: scale(1.08);
     }
     /*fin css corp tel*/
 
@@ -298,7 +412,7 @@ footer {
     footer {
         padding: 10px;
         font-size: x-small;
-        border-top:3px solid var(--peau-foncé);
+        border-top:3px solid var(--peau-fonce);
     }
     /*fin css footer tel*/
-} 
+}
