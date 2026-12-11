@@ -342,7 +342,6 @@ footer {
 
     #menu li:hover .menu-item, #menu li:focus-within .menu-item{
         background-color: var(--transparent);
-        border-color:var(--transparent) ;
         color: var(--peau-claire);
     }
 
