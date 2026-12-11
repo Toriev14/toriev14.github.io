@@ -22,7 +22,6 @@
 /*fin css menu deroulant*/
 
 /*debut css main*/
-
 #titre{ 
     display: flex;
     flex-direction: column;
@@ -74,7 +73,6 @@
 .lien-index-item div a{
     padding: 5px 0 5px 0;
 }
-/*
 /*fin css main*/
 
 /*css footer*/
