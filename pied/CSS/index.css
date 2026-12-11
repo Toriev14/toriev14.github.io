@@ -202,7 +202,7 @@ main {
     transition: transform 0.5s ease;
 }
 
-.lien-index-item:hover {
+.lien-index-item:hover, .lien-index-item:focus-within {
     transform: scale(1.2);
     border-color: var(--peau-fonce);
     background-color: var(--peau-tres-claire);
@@ -250,7 +250,7 @@ main {
     overflow: hidden;   
 }
 
-.lien-index-item:hover div{
+.lien-index-item:hover div, .lien-index-item:focus-within div{
     border-color: var(--peau-fonce);
 }
 
@@ -258,7 +258,7 @@ main {
     border-bottom: 2px solid var(--transparent);
 }
 
-.lien-index-item:hover div :last-child{
+.lien-index-item:hover div :last-child, .lien-index-item:focus-within div :last-child{
     border-bottom: 2px solid var(--transparent);
 }
 
@@ -268,7 +268,7 @@ main {
     color: var(--peau);
 }
 
-.lien-index-item:hover div a {
+.lien-index-item:hover div a , .lien-index-item:focus-within div a {
     border-color: var(--peau-fonce);
     color: var(--graphite);
 }
