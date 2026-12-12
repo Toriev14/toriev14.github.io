@@ -218,19 +218,19 @@ main {
 }
 
 #item-1::before{
-    background-image: url(../IMG/pied-anatomie.png);
+    background-image: url(../IMG/pied-anatomie.jpg);
 }
 
 #item-2::before{
-    background-image: url(../IMG/pied-malade.png);
+    background-image: url(../IMG/pied-malade.jpg);
 }
 
 #item-3::before{
-    background-image: url(../IMG/pied-maquiller.png);
+    background-image: url(../IMG/pied-maquiller.jpg);
 }
 
 #item-4::before{
-    background-image: url(../IMG/pied-admiration.png);
+    background-image: url(../IMG/pied-admiration.jpg);
 }
 
 .lien-index-item h2{
