@@ -357,7 +357,7 @@ footer a{
     footer {
         padding: 10px;
         font-size: x-small;
-        border-top:3px solid var(--peau-foncé);
+        border-top:3px solid var(--peau-fonce);
     }
     /*fin css footer tel*/
 } 
