@@ -319,7 +319,6 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: auto;
     
 }
 
@@ -327,9 +326,9 @@ main {
     font-size: 35px;
 }
 
-    .imgPied p{
-        font-size: clamp(10px,1vw,17px);
-    }
+.imgPied p{
+    font-size: clamp(10px,1vw,17px);
+}
 
 /*fin css main*/
 
